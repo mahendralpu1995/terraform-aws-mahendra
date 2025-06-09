@@ -1,0 +1,7 @@
+users:
+  - username: Mahendra
+    roles: [AmazonEC2FullAccess]
+  - username: Dinesh
+    roles: [AmazonS3ReadOnlyAccess]
+  - username: Subhash
+    roles: [AmazonS3ReadOnlyAccess, AmazonEC2FullAccess]
